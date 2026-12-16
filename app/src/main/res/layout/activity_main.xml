@@ -1,0 +1,81 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F5EF"
+    android:padding="22dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="NoteKu."
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#4E382B"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="My Personal Notes"
+        android:textSize="15sp"
+        android:textColor="#8B7768"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Judul catatan"
+        android:textColor="#3F3027"
+        android:textColorHint="#9C8B7D"
+        android:textSize="16sp"
+        android:singleLine="true"
+        android:padding="15dp"
+        android:backgroundTint="#987052"/>
+
+    <EditText
+        android:id="@+id/etContent"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Tulis catatanmu di sini..."
+        android:textColor="#3F3027"
+        android:textColorHint="#9C8B7D"
+        android:textSize="16sp"
+        android:gravity="top"
+        android:padding="15dp"
+        android:backgroundTint="#987052"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Simpan Catatan"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#987052"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="25dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Catatan Saya"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="#4E382B"
+        android:layout_marginBottom="12dp"/>
+
+    <ListView
+        android:id="@+id/listNotes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#E5D9CD"
+        android:dividerHeight="10dp"
+        android:paddingBottom="8dp"
+        android:clipToPadding="false"/>
+
+</LinearLayout>
